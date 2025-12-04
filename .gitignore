@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 项目数据文件
+data/videos/*.mp4
+data/videos/*.mkv
+data/videos/*.avi
+data/audios/*.mp3
+data/audios/*.wav
+data/transcripts/*.txt
+data/transcripts/*.md
+data/cache/*.json
+
+# 日志文件
+logs/*.log
+
+# 模型文件（太大，不上传）
+model/*.pt
+model/*.pth
+
+# 临时文件
+tmp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 测试文件
+*.mp3
+*.mp4
+*.wav
+test*

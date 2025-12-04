@@ -1,0 +1,13 @@
+# 音频处理
+openai-whisper>=20231117
+ffmpeg-python>=0.2.0
+
+# 视频下载
+requests
+free-proxy
+
+# 火山引擎SDK
+volcengine-python-sdk[ark]
+
+# 其他依赖
+setuptools-rust
